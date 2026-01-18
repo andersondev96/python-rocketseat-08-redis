@@ -1,7 +1,8 @@
 from redis import Redis
 from typing import Any, Union
+from .interfaces.redis_repository import RedisRepositoryInterface
 
-class RedisRepository:
+class RedisRepository(RedisRepositoryInterface):
     def __init__(self, redis_conn: Redis) -> None:
         self.__redis_conn = redis_conn
 
